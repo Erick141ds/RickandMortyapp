@@ -29,7 +29,7 @@ const createCard = (character) => {
     return div
 }
 
-/* Cargar personajes (con página opcional) */
+/* Cargar personajes */
 const loadCharacters = (page = 1) => {
     container.innerHTML = ''
 
@@ -48,7 +48,7 @@ const switchInvisible = () => {
     details.classList.toggle('invisible')
 }
 
-/* Buscar por ID (click) */
+/* Buscar por ID */
 const searchById = (e) => {
     if (e.target.classList.contains('btn')) {
         const id = e.target.dataset.id
